@@ -11,3 +11,5 @@ Tips for npm isntall
 `npm install --save react react-dom history react-router`
 
 `npm install -g webpack webpack-dev-server`
+
+`npm install --save chance`
